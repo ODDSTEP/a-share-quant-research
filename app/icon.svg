@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="40" fill="#0f172a"/>
+<polyline points="20,130 55,105 85,118 120,60 172,38" fill="none" stroke="#3b82f6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="172" cy="38" r="11" fill="#f05d68"/>
+<text x="96" y="170" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#93a4bd">秒级</text>
+</svg>
