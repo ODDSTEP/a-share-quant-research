@@ -1,0 +1,19 @@
+{
+  "name": "秒级走势研究台",
+  "short_name": "走势研究台",
+  "description": "纯统计模型逐笔验证研究工具，不构成投资建议",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
